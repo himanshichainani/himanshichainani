@@ -92,7 +92,7 @@ My work focuses on building scalable AI systems for large-scale log analytics, i
 
 ## 📫 Connect With Me
 
-* LinkedIn: [www.linkedin.com/in/himanshi-chainani](http://www.linkedin.com/in/himanshi-chainani)
+* LinkedIn: [www.linkedin.com/in/himanshi-chainani](http://www.linkedin.com/in/himanshichainani)
 * Email: [chainanihimanshi04@gmail.com](mailto:chainanihimanshi04@gmail.com)
 
 ---
