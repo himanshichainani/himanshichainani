@@ -1,8 +1,8 @@
 # Hi there, I'm Himanshi 👋
 
-### Software Engineer @ HPE | AI/ML Engineer | Cloud & Distributed Systems Enthusiast
+### Software Engineer | AI/ML Engineer | Cloud & Distributed Systems Enthusiast
 
-I'm a Software Engineer at Hewlett Packard Enterprise working on AI-driven enterprise platforms that combine Machine Learning, NLP, Distributed Systems, and Cloud-Native Infrastructure.
+I'm a Software Engineer working on AI-driven enterprise platforms that combine Machine Learning, NLP, Distributed Systems, and Cloud-Native Infrastructure.
 
 My work focuses on building scalable AI systems for large-scale log analytics, intelligent automation, and production-grade ML deployments. I enjoy taking solutions from research and experimentation all the way to deployment on Kubernetes.
 
@@ -92,7 +92,7 @@ My work focuses on building scalable AI systems for large-scale log analytics, i
 
 ## 📫 Connect With Me
 
-* LinkedIn: [www.linkedin.com/in/himanshi-chainani](http://www.linkedin.com/in/himanshichainani)
+* LinkedIn: [www.linkedin.com/in/himanshichainani](http://www.linkedin.com/in/himanshichainani)
 * Email: [chainanihimanshi04@gmail.com](mailto:chainanihimanshi04@gmail.com)
 
 ---
